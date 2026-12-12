@@ -20,3 +20,5 @@ cat /output/entry.txt
 The program writes the one line above to `$OUTPUT_DIR/entry.txt`
 (default `/output/entry.txt`), creating the directory if needed,
 with no trailing newline.
+
+Entered for [this make.fun bounty](https://make.fun/bounty/u-kin-a-robot-walks-into-a-bar-38010acd).
